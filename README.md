@@ -16,6 +16,9 @@ If you have an <i>awesome</i> bot you would like to add to this list, submit a P
 ### Funny Bots
 * [Placeholder](#)
 
+### Media & Download
+* [Cyber Collector](https://t.me/cybercollectorbot) - Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube+Shorts, X/Twitter, Facebook videos. No signup, no ads. [Website](https://cybercollector.hitkey.io)
+
 ### Reminders
 * [The Coffee's Bot](http://www.coffeesbot.com/) - Finds you the nearest Coffee shop!
 
