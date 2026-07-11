@@ -36,7 +36,7 @@ If you have an <i>awesome</i> bot you would like to add to this list, submit a P
 * [Kip](http://kipthis.com/) - An AI chatbot for Group Shopping!
 
 ### Health
-* [Weight Goal Bot](https://t.me/my_weight_goal_bot) - Tracks photo-backed weekly weight goals in English, Russian, and Chinese Telegram groups with charts, reminders, and achievements. [Open source](https://github.com/IgorShadurin/weight-telegram-bot).
+* [Weight Goal Bot](https://t.me/my_weight_goal_bot) - Tracks photo-backed weekly weight goals in Telegram groups with charts, reminders, 53 achievements, and nine natural localizations. [Apache-2.0 source](https://github.com/IgorShadurin/weight-telegram-bot).
 
 ### Finance
 * [Placeholder](#)
